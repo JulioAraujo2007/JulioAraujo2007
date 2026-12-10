@@ -2,7 +2,7 @@
 
 <p align="center">
   Estudante de Ciência da Computação na UCB, atuando na residência acadêmica Squad 23 (Porto Digital).<br/>
-  Desenvolvedor fullstack com foco em Java, Node.js, React e MySQL.
+  Futuro SOC / Pentester. Aprendendo Linux, Redes e ferramentas.
 </p>
 
 <p align="center">
@@ -19,7 +19,11 @@
 
 ## 💻 Tecnologias
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,c,nodejs,react,mysql&theme=dark"/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ## 🎮 Quebrando meus commits
